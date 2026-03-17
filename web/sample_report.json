@@ -1,0 +1,3974 @@
+{
+  "crews": [
+    {
+      "crew_id": "CREW-001",
+      "missions": [
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 42.94,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 4.8,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 39.32,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 22.57,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 32.23,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 22.23,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 3.28,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 31.62,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 48.54,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-002",
+      "missions": [
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 9.81,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 2.29,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 37.26,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 16.36,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 9.55,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 23.84,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 21.91,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 35.04,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 40.26,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 14.49,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 10.08,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 39.37,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-003",
+      "missions": [
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 39.06,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 7.08,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 33.45,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 38.27,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 27.72,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 1.64,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 10.81,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 11.77,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 14.14,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 27.9,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 33.25,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 8.43,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 4.59,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-004",
+      "missions": [
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 8.15,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 34.85,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 19.11,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 18.15,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 5.99,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 35.02,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 48.46,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 22.52,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 4.91,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 10.2,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 29.0,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 37.95,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 21.66,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 32.53,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-005",
+      "missions": [
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 2.18,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 16.56,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 29.42,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 46.26,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 29.59,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 47.93,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 4.23,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 24.59,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 23.73,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 16.65,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 1.18,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 44.82,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 5.52,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-006",
+      "missions": [
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 33.01,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 38.46,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 11.59,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 27.79,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 40.43,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 47.65,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 12.87,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 8.31,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 49.62,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 37.46,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 25.99,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 38.62,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 4.81,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-007",
+      "missions": [
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 46.85,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 6.23,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 9.05,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 43.74,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 38.89,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 25.09,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 11.56,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 33.92,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 34.74,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 10.07,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 36.98,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 6.28,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 15.12,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 33.18,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-008",
+      "missions": [
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 46.25,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 31.74,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 7.1,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 29.84,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 40.24,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 0.99,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 41.49,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 26.59,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 43.4,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 18.77,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 32.63,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 12.47,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 37.33,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 3.42,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 7.39,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-009",
+      "missions": [
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 7.28,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 14.31,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 5.86,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 8.81,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 29.6,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 15.97,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 43.76,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 9.16,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 12.54,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 2.56,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 26.24,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 2.69,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 5.05,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 48.98,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-010",
+      "missions": [
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 32.16,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 6.81,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 42.89,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 19.32,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 7.07,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 20.9,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 18.38,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 19.04,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 47.45,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 24.1,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 42.44,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-011",
+      "missions": [
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 26.68,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 14.48,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 34.77,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 6.69,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 36.31,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 46.8,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 40.06,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 39.15,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 12.74,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 4.84,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 28.29,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 23.35,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-012",
+      "missions": [
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 39.98,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 46.57,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 5.94,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 20.99,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 33.59,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 38.15,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 18.27,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 7.47,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 21.95,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 27.69,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 39.04,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 49.33,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-013",
+      "missions": [
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 6.01,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 31.89,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 34.34,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 22.77,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 22.98,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 15.17,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 5.62,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 43.97,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 5.41,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-014",
+      "missions": [
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 32.54,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 44.86,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 7.24,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 9.99,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 1.9,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 2.68,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 12.0,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 2.96,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 38.63,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 41.92,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 6.33,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 37.28,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 7.85,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-015",
+      "missions": [
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 13.61,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 49.01,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 30.85,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 44.22,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 4.68,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 49.0,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 31.86,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 7.34,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 28.94,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 32.5,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 25.47,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 23.76,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 13.98,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 21.45,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-016",
+      "missions": [
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 20.65,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 29.46,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 1.9,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 11.36,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 28.33,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 32.66,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 39.39,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 31.34,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 25.69,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 46.06,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 26.06,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 41.89,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 5.88,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-017",
+      "missions": [
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 2.87,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 8.73,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 37.16,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 42.84,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 7.77,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 18.31,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 49.77,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 34.41,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 19.45,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-018",
+      "missions": [
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 10.53,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 8.38,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 49.46,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 49.52,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 22.47,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 37.79,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 23.52,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 45.36,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 11.72,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 29.36,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 4.3,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 31.92,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 33.54,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-019",
+      "missions": [
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 18.39,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 42.24,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 38.45,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 45.49,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 42.53,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 26.62,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 19.99,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 8.96,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 9.66,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 22.47,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 29.96,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 35.18,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 49.09,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 38.1,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-020",
+      "missions": [
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 48.16,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 43.35,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 22.06,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 32.74,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 14.48,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 37.52,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 2.14,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 24.54,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 48.9,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 39.7,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 40.12,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 41.15,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 2.53,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-021",
+      "missions": [
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 35.69,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 43.29,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 2.54,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 31.13,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 25.78,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 1.58,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 33.61,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 42.65,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 15.02,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 19.91,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 9.46,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-022",
+      "missions": [
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 35.91,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 49.94,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 6.93,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 49.88,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 19.68,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 24.9,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 3.45,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 0.98,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 17.23,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 47.96,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 14.3,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 11.83,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 26.52,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-023",
+      "missions": [
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 32.71,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 12.14,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 43.73,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 28.12,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 21.98,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 49.74,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 45.14,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 9.34,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 32.68,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 25.69,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 47.99,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 2.15,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 22.81,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 15.7,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 19.29,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-024",
+      "missions": [
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 10.43,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 19.77,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 5.69,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 0.16,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 16.72,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 39.05,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 16.19,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 24.05,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 16.6,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 2.52,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 7.61,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 7.0,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 9.5,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 5.62,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-025",
+      "missions": [
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 28.5,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 0.34,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 30.99,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 42.79,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 45.95,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 49.23,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 40.68,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 30.08,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 20.76,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 1.59,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 1.05,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 35.43,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 15.93,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-026",
+      "missions": [
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 6.39,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 8.73,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 49.59,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 49.65,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 6.43,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 26.86,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 13.73,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 14.81,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 41.83,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 11.64,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 12.76,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 19.87,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 36.32,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 49.17,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 25.78,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-027",
+      "missions": [
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 26.06,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 44.49,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 34.16,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 9.0,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 42.96,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 23.54,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 43.93,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 37.11,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 39.17,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-028",
+      "missions": [
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 45.21,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 5.08,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 37.21,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 18.92,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 44.39,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 30.48,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 20.52,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 23.44,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 18.92,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 8.23,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 17.04,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 5.04,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-029",
+      "missions": [
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 13.98,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 9.37,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 13.05,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 24.13,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 24.83,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 12.7,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 43.85,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 49.23,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 3.68,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 15.29,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 42.31,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 27.16,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-030",
+      "missions": [
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 8.1,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 36.78,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 18.63,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 38.64,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 47.08,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 5.11,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 42.34,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 22.55,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 35.54,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 17.03,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-031",
+      "missions": [
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 12.32,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 47.01,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 25.93,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 26.53,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 6.67,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 47.62,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 8.26,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 10.47,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 6.04,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 16.14,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 20.08,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 9.44,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-032",
+      "missions": [
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 37.11,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 46.04,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 2.6,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 31.17,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 39.7,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 21.96,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 0.22,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 3.2,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 6.54,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 19.71,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 16.03,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 33.03,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 23.69,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 8.94,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 42.32,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-033",
+      "missions": [
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 44.64,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 26.62,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 15.19,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 36.95,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 28.13,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 45.36,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 32.39,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 22.06,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 4.68,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-034",
+      "missions": [
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 33.18,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 9.97,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 43.05,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 6.56,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 7.02,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 45.53,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 27.15,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 30.54,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 31.31,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 20.04,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 1.26,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 30.55,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 46.8,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-035",
+      "missions": [
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 27.27,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 16.77,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 45.64,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 48.91,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 38.26,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 22.88,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 32.28,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 29.34,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 11.02,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 8.47,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 16.87,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 7.0,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 5.87,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 9.71,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-036",
+      "missions": [
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 31.02,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 49.04,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 39.56,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 44.25,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 41.64,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 21.23,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 34.34,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 49.6,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 4.85,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 48.84,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 21.3,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 33.65,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 41.62,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 20.89,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 40.09,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-037",
+      "missions": [
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 7.28,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 4.9,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 3.47,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 0.13,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 1.84,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 41.17,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 43.05,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 26.99,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 19.78,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 12.95,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-038",
+      "missions": [
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 37.54,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 11.04,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 37.6,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 8.9,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 41.17,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 6.95,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 22.49,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 48.78,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 9.7,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 14.53,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 28.36,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 35.56,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 2.57,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 13.08,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-039",
+      "missions": [
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 41.35,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 19.33,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 15.81,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 33.86,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 10.69,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 32.35,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 23.55,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 46.78,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 29.33,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 34.01,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 10.43,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-040",
+      "missions": [
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 6.82,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 16.09,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 17.93,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 30.56,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 46.49,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 5.46,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 6.19,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 37.74,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 49.83,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-041",
+      "missions": [
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 16.26,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 28.89,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 48.93,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 24.73,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 19.94,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 6.49,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 5.25,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 29.51,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 21.63,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 46.35,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 16.53,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 28.44,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-042",
+      "missions": [
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 27.76,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 18.99,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 8.39,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 10.81,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 37.8,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 46.38,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 33.48,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 19.68,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 28.99,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 34.05,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 1.42,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 24.87,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-043",
+      "missions": [
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 39.35,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 43.95,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 13.59,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 38.77,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 48.27,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 42.8,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 43.92,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 5.15,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 28.26,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 30.4,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-044",
+      "missions": [
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 20.94,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 41.9,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 15.26,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 26.07,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 34.54,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 18.9,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 2.1,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 10.79,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 9.5,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 47.37,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 40.47,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-045",
+      "missions": [
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 32.62,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 21.51,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 1.89,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 47.94,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 35.32,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 2.35,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 41.89,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 41.75,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 26.79,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 19.92,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 3.25,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 9.55,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 48.22,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 35.42,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 48.8,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-046",
+      "missions": [
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 6.43,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 27.22,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 48.59,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 22.87,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 18.14,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 3.96,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 22.36,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 1.86,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 10.37,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 25.84,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 48.86,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 7.76,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 9.84,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 26.91,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-047",
+      "missions": [
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 40.05,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 43.22,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 4.62,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 21.95,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 38.56,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 9.22,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 33.68,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 11.51,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 46.84,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 5.45,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 25.46,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 49.74,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 21.15,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-048",
+      "missions": [
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 11.48,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 2.64,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 44.85,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 3.11,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 39.11,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 0,
+          "distance_km": 31.93,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 17.45,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 33.63,
+          "operation_time": 1
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 21.31,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 25.34,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 10.85,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 6.64,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 37.39,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 13.7,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 7.81,
+          "operation_time": 1
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-049",
+      "missions": [
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 26.52,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 38.05,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 17.95,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 7.46,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 6.45,
+          "operation_time": 0
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 35.28,
+          "operation_time": 0
+        },
+        {
+          "target_type": 0,
+          "action_type": 0,
+          "distance_km": 39.13,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 40.77,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 12.11,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 8.9,
+          "operation_time": 0
+        }
+      ]
+    },
+    {
+      "crew_id": "CREW-050",
+      "missions": [
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 12.12,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 0,
+          "distance_km": 13.71,
+          "operation_time": 0
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 22.0,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 1,
+          "distance_km": 11.88,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 46.51,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 43.37,
+          "operation_time": 1
+        },
+        {
+          "target_type": 3,
+          "action_type": 1,
+          "distance_km": 30.71,
+          "operation_time": 0
+        },
+        {
+          "target_type": 4,
+          "action_type": 1,
+          "distance_km": 39.59,
+          "operation_time": 1
+        },
+        {
+          "target_type": 1,
+          "action_type": 0,
+          "distance_km": 4.15,
+          "operation_time": 1
+        },
+        {
+          "target_type": 0,
+          "action_type": 1,
+          "distance_km": 24.77,
+          "operation_time": 0
+        },
+        {
+          "target_type": 2,
+          "action_type": 0,
+          "distance_km": 28.45,
+          "operation_time": 1
+        },
+        {
+          "target_type": 2,
+          "action_type": 1,
+          "distance_km": 5.52,
+          "operation_time": 1
+        }
+      ]
+    }
+  ]
+}

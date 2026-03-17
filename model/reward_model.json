@@ -1,0 +1,20 @@
+{
+  "model_type": "LinearRegression",
+  "feature_names": [
+    "TargetType",
+    "ActionType",
+    "Distance_scaled",
+    "OperationTime"
+  ],
+  "coefficients": [
+    6.593278,
+    6.455778,
+    3.980062,
+    3.021047
+  ],
+  "intercept": 5.226275,
+  "distance_scaler": {
+    "min": 0.1,
+    "max": 50.0
+  }
+}
